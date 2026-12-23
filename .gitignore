@@ -1,0 +1,12 @@
+# Keil uVision build output
+*.OBJ
+*.obj
+*.LST
+*.lst
+*.M51
+*.lnp
+*.plg
+*.Opt
+*.Bak
+*.hex
+*.Uv2
